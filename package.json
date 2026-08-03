@@ -1,0 +1,24 @@
+{
+  "name": "character_viewer_micro",
+  "version": "1.0.0",
+  "description": "Character viewer microservice for CS361",
+  "main": "index.js",
+  "scripts": {
+    "start": "node character_viewer.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/C-Barackman/character_viewer_micro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/C-Barackman/character_viewer_micro/issues"
+  },
+  "homepage": "https://github.com/C-Barackman/character_viewer_micro#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
