@@ -30,5 +30,5 @@ app.post("/character_view/w&w", (req, res) => {
 });
 
 app.listen(PORT, () =>{
-    console.log(`Randomizer Microservice is running on port ${PORT}`);
+    console.log(`Character Viewer Microservice is running on port ${PORT}`);
 });
