@@ -16,8 +16,6 @@ app.post("/character_view/w&w", (req, res) => {
 
     Health: ${player.current_health}/${player.max_health}
     
-    Mana: ${player.current_mana}/${player.max_mana}
-    
     Defense:
         Physical: ${player.phys_defense}
         Magical: ${player.magic_defense}
